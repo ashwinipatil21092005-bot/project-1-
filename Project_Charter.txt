@@ -1,0 +1,18 @@
+PROJECT CHARTER
+Project: Retail Sales & Customer Performance Analysis
+Duration: Days 16–30
+Business problem: Retail managers need a clear view of sales trends, product contribution, customer purchasing patterns, and regional performance.
+Objective: Convert transaction data into reliable KPIs, analysis, visualizations, and actionable recommendations.
+Stakeholders: Business owner, sales manager, inventory manager, marketing team, finance team.
+Scope: Data audit, cleaning, KPI creation, SQL analysis, sales/product/customer/region analysis, dashboard, recommendations, report, presentation.
+Out of scope: Profit and margin analysis without cost data; causal claims without suitable experimental or additional data.
+Business questions:
+1. What is total revenue and how many orders were placed?
+2. How does revenue change month by month?
+3. Which products generate the highest revenue?
+4. Which categories contribute most to sales?
+5. Which customers spend the most?
+6. How many customers place repeat orders?
+7. Which regions have the highest revenue?
+8. Do regions differ in revenue per order?
+Success criteria: Reproducible cleaning steps, consistent KPIs across tools, clear charts, documented limitations, and completed report/presentation.
